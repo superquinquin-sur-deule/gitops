@@ -20,7 +20,7 @@ spec:
           main:
             image:
               repository: ghcr.io/superquinquin-sur-deule/sqq-sondages
-              tag: latest@sha256:66ea6e09d7c61b5c67f7549d89553931f388bda6c3a849c5e0f9dbb5b275575c
+              tag: latest@sha256:bdfb17f4e93d967e89fceb243e3b343614bf6c866a685d1ddded0871172eddaa
 
             envFrom:
               - secretRef:
